@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy School Canteen</title>
+    <!-- Font Awesome for icons (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=lrUKbJXqMzT_iNokQFx45ULs3-lERuwng8udfvY_pEK36YeI8hz5uEg7opD2DWZhC_2VJjlinNAG0V2rB3MNbWD457OPtZXI8QIa8_9he1P9X8InDidSpDzzFAZ3ge3Wo2YrpY8OdiUjmzBMLb2RlSkU3yv_QWpMlXAGqUQW67AvgMe3UaTuhdsvQRNGe7oNEMNXhvLJkg0nDZghOtbBBP8c1A2r2g683msrwz4noSigBVQDsFg2xHn9uRnjz923iRca-eAASlI1mGcBW8j3v6hFv6Usue5iH-B9URqpSkeslUgyM0BKLEeJvtjZi_Z2AkvSdZQfz_L9Ar5kuhCrTvtZtOnJ-3D5aoXGsnX6CAEeDrssnLM38ptDl9cMv3m7ZlO_9rY5X4JJplF_Mc2OLI6wiuUVmKrGMchoVcudi3QRSCU0ddCl9NS_wqySmFQWUQ_wZU845n7ecYdIb_evnp0MdXfVQaHS93F_A0eUj83MKbReYCiTQZaOiqmiXL9oxQldVM7EtyJ8HPpCWlfO-tlFVuA2S4PweF93uy0jJOyIrNrwMq_Y633BRx5_gMCv9eGTfmLRAoPgNBP4ND0m-XsbMA_gqLxm3VHG0KpRCAWdlKVdkntdjHUlCcaq7FjY_CrqCwEZ41S76ecl6qYGcfXHGihIutyWQ-nr-1OTh6pUhOnYzZaWSFZZO7J9CdLh666qWir9N9frlFNlKJRIbl-dU-lR8EXAhHs-9uCioraFqahQTJ7viRCQhzrlogEobvHMnhOlsDBYHlsNoTRLolFAIswQuv9B63zzAOFSJkRV7BN4ATBjna-zCJXLIXRHt4zaWVPQt98KmsAK0lvTkFbX15nks7hFMjcvolOrFvvAIJQuvA05VNVNHEPqzWQT7OxtykzksyhdWLjuRcyptGgmv-qlwlI6Od1dTnVuBgwP1N2PDdI0EyeUernyX5kU5KJu1d1NUFRiLmwHd0cnaIw2b9o6uhyZ8go1JiNP5lc55dYca9qv9qNyb3SCgxZ9ov75noor_n2kCbRJ7SiCzXi4xd7RwMVVt3CEZNGpLlEZB-VMyss2d21tRfwiW8AfZ7uFcpndY8wmDyI3W1vNuWQtT1To3Ig8T2aJNuJzwFAlvHDAVuo3kieLw5X1qunMWOn600A1R4D9zU3dPcW7BFDkzQLjg62E7FUW4AbXCk5_11zV9XUF9vyR4m6p5e69B3cJHHdJFm1iXsxDrXcuzf4JexzNJiWSIWbX7uWoLVYYJapWZiOyd_iPixAGp65NfcNkUpHDbWaR_3HjrBH4sMFUAopC6HJj5tyD3-xJ9c7xLxqZYTR2GEiHutjGvEmG5GJVBt30sRqlEid8JpBoW53votHQQDAmJP2q_iuNLL36ao1nhT930VM31bTdCKz_Jhy9x_w0JPIfxZdAJKcdCu9Ga_n6hbH8F82CQrxvH8y72MMaH5wxbeoO8flHT_ZtRlHDp_wrewU5RywG4fqDZgjNQG8WNtEsGpMMQNUUdjYyH0u6CNL9yjR7-fLnIDfTgrbv1KpcO2zSEWMIYxDBGIi9Pb018f7YEtz6KKxlWHCijaB6RofParPTEyQGfEKpavtwjUqiko5YuCGR8BNcDtPdin19vHr6dipxjLMHkcwsJwDkshWRz7bVnCNxDiPIXYcp2hbdcjstmuNho-RkJoZ9YKa0SWRHAR3YRep3nf6nKS1TMkO2oBOyMOeTyoGhCXSdN7nso5DcFwJUzySL5xGrH11ymwmY1xumwCeQlr0Fjhp4oiefkJty3Tg7zZBs3-HZCgwRxU60i3LGZ9oOtQ" nonce="f5d1461d120da899c6204c4330f85c59" charset="UTF-8"></script><style>
+        /* ========== RESET & BASE ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+
+        body {
+            background: #f0f7e8;  /* soft mint background */
+            color: #1e3a2f;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* ========== HEADER & NAV ========== */
+        header {
+            background: linear-gradient(145deg, #2b5e3b, #1f4b2d);
+            color: white;
+            padding: 1.5rem 2rem 1rem;
+            box-shadow: 0 8px 15px rgba(0,40,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        header h1 i {
+            color: #ffd966;
+            font-size: 2rem;
+        }
+
+        .intro {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            opacity: 0.95;
+            max-width: 700px;
+        }
+
+        nav {
+            margin-top: 1.2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            font-weight: 500;
+        }
+
+        nav a {
+            color: #f5f9e3;
+            text-decoration: none;
+            font-size: 1.15rem;
+            padding: 0.4rem 0;
+            border-bottom: 2px solid transparent;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            border-bottom-color: #ffd966;
+            color: white;
+        }
+
+        /* ========== MAIN LAYOUT ========== */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* section titles */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin: 2rem 0 1.2rem 0;
+            color: #1d4d2b;
+            border-left: 10px solid #7bb85a;
+            padding-left: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-title i {
+            color: #e68a2e;
+            font-size: 2rem;
+        }
+
+        /* ========== HIGHLIGHT (HEALTHY CHOICE OF THE DAY) ========== */
+        .highlight-card {
+            background: #ffffffd9;
+            backdrop-filter: blur(2px);
+            border-radius: 40px 20px 20px 40px;
+            padding: 1.8rem 2rem;
+            margin: 1rem 0 2rem;
+            box-shadow: 0 10px 25px rgba(55, 90, 30, 0.2);
+            border: 2px solid #b6d7a8;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .highlight-text {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #1f4b2d;
+        }
+
+        .highlight-text i {
+            font-size: 3rem;
+            color: #f4a261;
+        }
+
+        .choice-name {
+            background: #2b5e3b;
+            color: white;
+            padding: 0.5rem 2rem;
+            border-radius: 60px;
+            font-size: 1.9rem;
+            font-weight: 700;
+            box-shadow: 0 4px 0 #1a351f;
+        }
+
+        /* ========== FOOD GRID ========== */
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: 30px 30px 25px 25px;
+            overflow: hidden;
+            box-shadow: 0 12px 18px -8px rgba(0, 50, 10, 0.2);
+            transition: all 0.3s ease;
+            border: 1px solid #c8e0b0;
+            cursor: pointer;
+        }
+
+        .food-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 25px 30px -8px #2f5a3a70;
+            border-color: #7fb07f;
+        }
+
+        /* card image placeholder (uniform) */
+        .card-img {
+            width: 100%;
+            height: 170px;
+            background: #cbe5c2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #3f7544;
+            border-bottom: 4px solid #aad6aa;
+        }
+
+        .card-content {
+            padding: 1.3rem 1.2rem 1.5rem;
+        }
+
+        .food-name {
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: #1f4b2d;
+            margin-bottom: 0.25rem;
+        }
+
+        .food-desc {
+            color: #2f543a;
+            margin: 0.5rem 0 1rem;
+            font-size: 0.95rem;
+        }
+
+        .nutrition-btn {
+            background: #f5f9e3;
+            border: 2px solid #5f8b4b;
+            color: #1f4b2d;
+            font-weight: 600;
+            padding: 0.6rem 1.4rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.2s;
+            cursor: pointer;
+            box-shadow: 0 3px 0 #3f6740;
+        }
+
+        .nutrition-btn:hover {
+            background: #e2f0d6;
+            border-color: #3c6e3c;
+            transform: scale(1.02);
+        }
+
+        .nutrition-btn i {
+            font-size: 1.1rem;
+        }
+
+        /* ========== NUTRITION TIPS SECTION (editable) ========== */
+        .tips-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 30px 0 40px;
+        }
+
+        .tip-card {
+            background: #ffffffde;
+            flex: 1 1 220px;
+            border-radius: 40px 20px 40px 20px;
+            padding: 1.8rem 1.2rem;
+            box-shadow: 0 8px 18px #b1cfaa;
+            border: 2px dashed #7cb57c;
+            text-align: center;
+            backdrop-filter: blur(2px);
+        }
+
+        .tip-card i {
+            font-size: 2.8rem;
+            color: #f4a261;
+            margin-bottom: 0.8rem;
+        }
+
+        .tip-card p {
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        /* ========== DAILY FACT BUTTON ========== */
+        .fact-box {
+            background: #ffefc0;
+            border-radius: 60px;
+            padding: 0.8rem 1.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin: 30px 0 10px;
+            border: 2px solid #cca66b;
+        }
+
+        .fact-text {
+            font-size: 1.3rem;
+            color: #3b5215;
+            font-weight: 500;
+            background: white;
+            border-radius: 40px;
+            padding: 0.5rem 1.5rem;
+        }
+
+        .fact-btn {
+            background: #5f8b4b;
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            padding: 0.6rem 1.8rem;
+            border-radius: 40px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 4px 0 #2d502d;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .fact-btn:hover {
+            background: #4f7942;
+            transform: scale(0.98);
+        }
+
+        /* ========== MODAL (POPUP) ========== */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(30, 50, 20, 0.7);
+            backdrop-filter: blur(5px);
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+        }
+
+        .modal-card {
+            background: #fefef7;
+            max-width: 450px;
+            width: 90%;
+            border-radius: 60px 20px 60px 20px;
+            padding: 2.2rem 2rem;
+            box-shadow: 0 30px 40px #1f4b2d;
+            border: 4px solid #a6d18e;
+            position: relative;
+            animation: pop 0.2s ease;
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0.7); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .modal-card h2 {
+            font-size: 2.3rem;
+            color: #1f4b2d;
+            border-bottom: 3px solid #b8d9aa;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .modal-detail {
+            font-size: 1.2rem;
+            margin: 0.8rem 0;
+        }
+
+        .modal-detail strong {
+            color: #286b36;
+            width: 140px;
+            display: inline-block;
+        }
+
+        .health-tag {
+            display: inline-block;
+            background: #ffe48f;
+            border-radius: 50px;
+            padding: 0.4rem 1.5rem;
+            font-weight: 700;
+            color: #3a5e1f;
+            margin-top: 10px;
+        }
+
+        .close-modal {
+            background: #e03a3a;
+            color: white;
+            border: none;
+            font-size: 2rem;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            box-shadow: 0 3px 0 #882a2a;
+        }
+
+        .close-modal:hover {
+            background: #c12222;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            nav { gap: 1.2rem; }
+            .choice-name { font-size: 1.4rem; }
+        }
+
+        /* about section minor style */
+        .about-text {
+            background: #e2f0da;
+            border-radius: 50px;
+            padding: 2rem;
+            font-size: 1.25rem;
+            margin: 30px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #386035;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1><i class="fas fa-apple-alt"></i> Healthy School Canteen</h1>
+    <div class="intro">Fresh fuel for young minds — make every bite count! Eating well helps you focus, play, and grow.</div>
+    <nav>
+        <a href="#home">🏠 Home</a>
+        <a href="#menu-section">🍽️ Menu</a>
+        <a href="#nutrition-tips">💡 Nutrition Tips</a>
+        <a href="#about">📚 About</a>
+    </nav>
+</header>
+
+<main class="container" id="home">
+    <!-- ===== HIGHLIGHT: HEALTHY CHOICE OF THE DAY ===== -->
+    <div class="highlight-card" id="daily-highlight">
+        <div class="highlight-text">
+            <i class="fas fa-medal"></i> 
+            <span>🌟 Healthy choice of the day:</span>
+        </div>
+        <div class="choice-name" id="dailyChoice">Vegetable Salad</div>
+    </div>
+
+    <!-- ===== MENU SECTION (food cards built from JSON) ===== -->
+    <section id="menu-section">
+        <div class="section-title"><i class="fas fa-carrot"></i> Today's Fresh Menu</div>
+        <div class="food-grid" id="foodCardContainer"></div>
+    </section>
+
+    <!-- ===== NUTRITION TIPS SECTION (editable via JSON) ===== -->
+    <section id="nutrition-tips">
+        <div class="section-title"><i class="fas fa-lightbulb"></i> Smart Bites — tips</div>
+        <div class="tips-container" id="tipsContainer"></div>
+    </section>
+
+    <!-- ===== DAILY NUTRITION FACT (interactive) ===== -->
+    <div class="fact-box">
+        <span class="fact-text" id="dailyFactDisplay">Drink water for better focus</span>
+        <button class="fact-btn" id="newFactBtn"><i class="fas fa-sync-alt"></i> New fact</button>
+    </div>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about">
+        <div class="section-title"><i class="fas fa-seedling"></i> About Us</div>
+        <div class="about-text">
+            We believe healthy food can be delicious and cool. Our canteen sources local ingredients and provides transparent nutrition info.
+        </div>
+    </section>
+</main>
+
+<footer>
+    <i class="fas fa-leaf"></i> Eat bright, stay bright · School canteen powered by fresh ideas
+</footer>
+
+<!-- ========== MODAL (POPUP) ========== -->
+<div id="nutritionModal" class="modal">
+    <div class="modal-card">
+        <button class="close-modal" id="closeModalBtn">&times;</button>
+        <h2 id="modalFoodName">Sample</h2>
+        <div class="modal-detail"><strong>Calories</strong> <span id="modalCalories"></span></div>
+        <div class="modal-detail"><strong>Benefits</strong> <span id="modalBenefits"></span></div>
+        <div class="modal-detail"><strong>Classification</strong> <span id="modalClass"></span></div>
+        <div class="modal-detail" style="margin-top: 15px;"><strong>💚 Tip</strong> <span id="modalTip"></span></div>
+        <div class="health-tag" id="modalHealthTag">🌿 healthy</div>
+    </div>
+</div>
+
+<script>
+    // ==========================================================================
+    //  EDITABLE CONTENT SECTION — REPLACE OR UPDATE USING NOTEBOOKLM NOTES
+    //  Food data, tips & daily facts are stored in easy JSON. 
+    //  Modify any field, add new items — layout auto-updates.
+    // ==========================================================================
+
+    // ----- FOOD DATA (name, description, calories, benefits, healthTip) -----
+    const foodData = [
+        {
+            name: "Cheese Bread",
+            description: "Flour, cheese, eggs.",
+            calories: "150-200 kcal",
+            benefits: "Calcium, protine, carbs",
+            price: "₱12",
+            classification: "Healthy"
+        },
+        {
+            name: "Pastil",
+            description: "Rice, shredded chicken, soy sauce, garlic, onion, chili oil.",
+            calories: "300-350 kcal",
+            benefits: "Gives energy from rice and helps muscle repair because of protein",
+            price: "₱10",
+            classification: "Healthy"
+        },
+        {
+            name: "Fried Chicken",
+            description: "Crispy oven-baked chicken piece (not deep fried).",
+            calories: "340 kcal",
+            benefits: "High protein, but watch the breading",
+            Price: "₱20",
+            classification: "Moderate"
+        },
+        {
+            name: "Taco",
+            description: "Taco shell, ground meat, lettuce, tomato, cheese, onion, sauce.",
+            calories: "200-250 kcal",
+            benefits: "Complex carbs for long-lasting energy",
+            Price: "₱25",
+            classification: "Healthy"
+        },
+        {
+            name: "Lemon Juice",
+            description: "Freshly squeezed lemon, with sugar.",
+            calories: "110 kcal",
+            benefits: "Natural vitamins",
+            price: "₱10",
+            classification: "Moderate"
+        },
+        {
+            name: "Hotcakes",
+            description: "Flour, egg, milk, sugar, baking powder, butter or oil, syrup",
+            calories: "180-200 kcal",
+            benefits: "Carbohydrates, calcium, small amount of protein."
+            price: "₱10",
+            classification: "Healthy"
+        }
+    ];
+
+    // ----- NUTRITION TIPS (editable) -----
+    const nutritionTips = [
+        { icon: "fas fa-balance-scale", tip: "Balance your plate: half veggies, quarter protein, quarter carbs." },
+        { icon: "fas fa-apple-whole", tip: "Fruits and veggies give vitamins to fight off sick days." },
+        { icon: "fas fa-bottle-water", tip: "Swap sugary sodas for water — brain loves hydration!" },
+        { icon: "fas fa-clock", tip: "Don't skip breakfast; it kick-starts your metabolism." }
+    ];
+
+    // ----- DAILY NUTRITION FACTS (interactive button cycles) -----
+    const dailyFacts = [
+        "Water boosts concentration – drink 6–8 cups a day.",
+        "Calcium (milk/yogurt) builds strong bones.",
+        "Iron from spinach helps carry oxygen in blood.",
+        "Vitamin C from oranges helps heal cuts.",
+        "Nuts contain healthy fats for brain power."
+    ];
+
+    // ===== No need to edit below this line =====
+    // ==========================================================================
+
+    // Render food cards from foodData
+    function renderFoodCards() {
+        const container = document.getElementById('foodCardContainer');
+        container.innerHTML = ''; // clear
+        foodData.forEach((food, index) => {
+            // create card
+            const card = document.createElement('div');
+            card.className = 'food-card';
+            card.setAttribute('data-index', index);
+            // image placeholder with icon based on name
+            const icon = getIconForFood(food.name);
+            card.innerHTML = `
+                <div class="card-img"><i class="fas ${icon}"></i></div>
+                <div class="card-content">
+                    <div class="food-name">${food.name}</div>
+                    <div class="food-desc">${food.description}</div>
+                    <button class="nutrition-btn view-nutrition" data-index="${index}"><i class="fas fa-chart-pie"></i> View Nutrition</button>
+                </div>
+            `;
+            container.appendChild(card);
+        });
+
+        // attach event listeners to each button (and also make whole card clickable? we attach to button)
+        document.querySelectorAll('.view-nutrition').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();  // avoid weirdness
+                const idx = btn.getAttribute('data-index');
+                showModal(idx);
+            });
+        });
+
+        // optional: clicking card also shows modal (but we used button; for better UX also card click)
+        document.querySelectorAll('.food-card').forEach(card => {
+            card.addEventListener('click', (e) => {
+                // if the click wasn't directly on button, still trigger modal from index
+                if (!e.target.classList.contains('view-nutrition') && !e.target.closest('.view-nutrition')) {
+                    const idx = card.getAttribute('data-index');
+                    showModal(idx);
+                }
+            });
+        });
+    }
+
+    // helper icon
+    function getIconForFood(name) {
+        if (name.includes('Salad')) return 'fa-leaf';
+        if (name.includes('Sandwich')) return 'fa-bread-slice';
+        if (name.includes('Chicken')) return 'fa-drumstick-bite';
+        if (name.includes('Rice')) return 'fa-bowl-food';
+        if (name.includes('Juice')) return 'fa-juice';
+        if (name.includes('Snacks')) return 'fa-cookie-bite';
+        return 'fa-carrot';
+    }
+
+    // show modal for food at index
+    function showModal(index) {
+        const food = foodData[index];
+        if (!food) return;
+
+        document.getElementById('modalFoodName').innerText = food.name;
+        document.getElementById('modalCalories').innerText = food.calories;
+        document.getElementById('modalBenefits').innerText = food.benefits || '—';
+        document.getElementById('modalTip').innerText = food.healthTip || 'Enjoy mindfully!';
+        let healthClass = food.classification || 'Healthy';
+        document.getElementById('modalClass').innerText = healthClass;
+        const tag = document.getElementById('modalHealthTag');
+        tag.innerText = '🌿 ' + healthClass;
+        if (healthClass === 'Healthy') tag.style.background = '#b8e0b0';
+        else if (healthClass === 'Moderate') tag.style.background = '#ffe28f';
+        else tag.style.background = '#f9c4b0';
+
+        document.getElementById('nutritionModal').style.display = 'flex';
+    }
+
+    // render tips
+    function renderTips() {
+        const tipContainer = document.getElementById('tipsContainer');
+        tipContainer.innerHTML = '';
+        nutritionTips.forEach(item => {
+            const div = document.createElement('div');
+            div.className = 'tip-card';
+            div.innerHTML = `<i class="${item.icon}"></i><p>${item.tip}</p>`;
+            tipContainer.appendChild(div);
+        });
+    }
+
+    // set healthy choice of the day (random from foodData with classification healthy)
+    function setDailyHealthyChoice() {
+        const healthyItems = foodData.filter(f => f.classification === 'Healthy' || f.classification.includes('Healthy'));
+        if (healthyItems.length > 0) {
+            const random = healthyItems[Math.floor(Math.random() * healthyItems.length)];
+            document.getElementById('dailyChoice').innerText = random.name;
+        } else {
+            document.getElementById('dailyChoice').innerText = foodData[0].name;
+        }
+    }
+
+    // daily fact manager
+    let factIndex = 0;
+    function updateFactDisplay() {
+        document.getElementById('dailyFactDisplay').innerText = dailyFacts[factIndex];
+    }
+    document.getElementById('newFactBtn').addEventListener('click', () => {
+        factIndex = (factIndex + 1) % dailyFacts.length;
+        updateFactDisplay();
+    });
+
+    // modal close
+    document.getElementById('closeModalBtn').addEventListener('click', () => {
+        document.getElementById('nutritionModal').style.display = 'none';
+    });
+    window.addEventListener('click', (e) => {
+        const modal = document.getElementById('nutritionModal');
+        if (e.target === modal) modal.style.display = 'none';
+    });
+
+    // smooth nav
+    document.querySelectorAll('nav a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if (href.startsWith('#')) {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+
+    // initialise everything
+    window.addEventListener('load', () => {
+        renderFoodCards();
+        renderTips();
+        setDailyHealthyChoice();
+        updateFactDisplay();
+    });
+
+</script>
+
+<!-- 
+    ================= NOTE =================
+    EDITABLE JSON SECTIONS (above in script):
+    - foodData : all menu items + nutrition
+    - nutritionTips : simple tips
+    - dailyFacts : rotating facts
+    
+    Replace / edit using NotebookLM content — layout remains intact.
+    =========================================
+-->
+</body>
+</html>
